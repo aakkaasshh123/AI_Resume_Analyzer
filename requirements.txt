@@ -1,0 +1,25 @@
+# Core NLP and Transformer Libraries
+transformers==4.45.0
+sentence-transformers==2.6.1
+torch==2.3.1
+langchain==0.2.12
+
+# Machine Learning and Text Similarity
+scikit-learn==1.5.2
+numpy==1.26.4
+pandas==2.2.2
+
+# Text Extraction and Processing
+pdfplumber==0.11.0
+python-docx==1.1.2
+pytesseract==0.3.13
+Pillow==10.4.0
+
+# Utility and Helpers
+tqdm==4.66.4
+regex==2024.7.24
+nltk==3.9.1
+
+# Optional (for running notebooks)
+jupyter==1.0.0
+notebook==7.2.1

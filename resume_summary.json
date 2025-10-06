@@ -1,0 +1,107 @@
+{
+    "summary": "John Doe is a Data Analyst with 3+ years of experience in data visualization, predictive analytics, and automation. Skilled in Python, SQL, Power BI, and machine learning. Proven track record in optimizing reporting pipelines and improving business insights. FinEdge Analytics Pvt. Ltd. Bengaluru, India June 2021 - Present. Designed Power BI dashboards for marketing analytics, improving reporting efficiency by 45%. Developed predictive models for customer churn (92% accuracy) Deployed regression models on AWS EC2 for real-time forecasting. Axis Bank Mumbai, India Jan 2020 - May 2021. Conducted financial data analysis for retail lending. Created Tableau dashboards for credit risk visualization. Automated Excel processes, saving 10+ man-hours weekly. Deployed regression models on AWS EC2 for real-time forecasting. Implemented ARIMA and Prophet models for sales forecasting. Improved accuracy by 20%. Employee of the Quarter for data-driven process optimization. Published research paper: 'Predictive Analytics in Retail Banking' (IEEE, 2023)",
+    "extracted_info": {
+        "email": [
+            "johndoe.analytics@gmail.com"
+        ],
+        "phone": [
+            "+91-9876543210"
+        ],
+        "skills": [
+            "AWS",
+            "Azure",
+            "Data Analysis",
+            "Data Visualization",
+            "Excel",
+            "Machine Learning",
+            "Marketing",
+            "Matplotlib",
+            "NumPy",
+            "Pandas",
+            "Power BI",
+            "Python",
+            "R",
+            "SQL",
+            "Tableau"
+        ],
+        "named_entities": {
+            "ORG": [
+                "##SQL",
+                "A",
+                "Analyst Intern Axis Bank Mumbai",
+                "Analytics Pvt. Ltd",
+                "Institute",
+                "Mat",
+                "Mon",
+                "MySQL",
+                "N",
+                "Pandas",
+                "Post",
+                "Tableau"
+            ],
+            "LOC": [
+                "Bengaluru",
+                "India"
+            ],
+            "MISC": [
+                "##g",
+                "B",
+                "Power B",
+                "Python",
+                "SQL"
+            ]
+        }
+    },
+    "skill_categories": {
+        "Programming": [
+            "Python",
+            "R"
+        ],
+        "Data Analytics": [
+            "Data Analysis",
+            "Data Visualization",
+            "Excel",
+            "Machine Learning",
+            "Numpy",
+            "Pandas",
+            "Power Bi",
+            "Sql",
+            "Tableau"
+        ],
+        "Cloud & DevOps": [
+            "Aws",
+            "Azure"
+        ],
+        "Business & Management": [
+            "Marketing"
+        ],
+        "Other": [
+            "Matplotlib"
+        ]
+    },
+    "resume_score": {
+        "TF-IDF Score": 20.78,
+        "Semantic Score": 64.86,
+        "Keyword Match %": 65.22,
+        "Experience Years": 3,
+        "Matched Keywords": [
+            "analyst",
+            "and",
+            "aws",
+            "azure",
+            "bi",
+            "data",
+            "experience",
+            "in",
+            "learning",
+            "machine",
+            "power",
+            "python",
+            "sql",
+            "tableau",
+            "with"
+        ],
+        "Final Resume Score": 60.59
+    },
+    "analysis_time_sec": 68.88
+}
